@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@55c2c1448f86e01eaae002a5a3a9624417608d84
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6
 
   go-test-matrix:
     runs-on: ubuntu-latest
